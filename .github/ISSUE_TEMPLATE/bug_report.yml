@@ -1,0 +1,41 @@
+name: Bug report
+description: Something does not work as described
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: What you did, what you expected, and what happened instead.
+    validations:
+      required: true
+  - type: textarea
+    id: output
+    attributes:
+      label: Output
+      description: The pullguard output from your terminal.
+      render: text
+  - type: input
+    id: version
+    attributes:
+      label: pullguard version
+      placeholder: output of `pullguard version`
+    validations:
+      required: true
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Platform
+      options: [Linux, macOS, Windows, Termux, Other]
+    validations:
+      required: true
+  - type: input
+    id: git
+    attributes:
+      label: Git version
+      placeholder: output of `git --version`
+  - type: dropdown
+    id: setup
+    attributes:
+      label: Setup
+      options: [Per repository (pullguard init), Global (pullguard init --global), Both]
